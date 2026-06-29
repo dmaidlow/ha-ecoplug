@@ -1,6 +1,8 @@
 The MIT License (MIT)
 
-Copyright (c) 2016 philburr
+Copyright (c) 2016 philburr        (original pyecoplug legacy protocol library)
+Copyright (c) 2026 IWCaldwell     (KAB protocol, via homebridge-ecoplugs)
+Copyright (c) 2026 Darrin Maidlow
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

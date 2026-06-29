@@ -1,8 +1,14 @@
 {
   "domain": "ecoplug",
-  "name": "Ecoplug",
-  "documentation": "https://github.com/gbealmer/pyecoplug/",
+  "name": "EcoPlug",
+  "codeowners": ["@dmaidlow"],
+  "config_flow": true,
   "dependencies": [],
-  "codeowners": [],
-  "requirements": ["pyecoplug==0.0.5"]
+  "documentation": "https://github.com/dmaidlow/pyecoplug",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/dmaidlow/pyecoplug/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
 }

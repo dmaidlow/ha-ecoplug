@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "EcoPlug",
+        "description": "Discover EcoPlug outlets on your network. Leave the protocol on Auto and the IP fields blank unless you know you need them.",
+        "data": {
+          "protocol": "Protocol",
+          "source_ip": "Source IP (optional)",
+          "broadcast_address": "Broadcast address (optional)"
+        },
+        "data_description": {
+          "protocol": "Auto tries both. KAB = newer/encrypted devices (e.g. TM-050B). Legacy = older FtNetManager plugs.",
+          "source_ip": "Local IP of the Home Assistant interface on the plugs' network to send discovery from (e.g. 10.30.0.9). Blank uses all interfaces.",
+          "broadcast_address": "Broadcast address to use (e.g. 10.30.0.255 for a directed broadcast). Blank uses 255.255.255.255."
+        }
+      }
+    },
+    "error": {
+      "no_plugs_found": "No EcoPlug outlets responded. Check the plugs are powered and reachable on the selected network/VLAN, then adjust the source IP or broadcast address.",
+      "cannot_bind": "Could not bind to that source IP. Make sure it is a local address on this Home Assistant host."
+    },
+    "abort": {
+      "already_configured": "EcoPlug is already set up.",
+      "single_instance_allowed": "EcoPlug is already set up. Only one instance is allowed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "EcoPlug discovery options",
+        "description": "Adjust the protocol and how Home Assistant reaches the plugs. Changing these reloads the integration.",
+        "data": {
+          "protocol": "Protocol",
+          "source_ip": "Source IP (optional)",
+          "broadcast_address": "Broadcast address (optional)"
+        },
+        "data_description": {
+          "protocol": "Auto tries both. KAB = newer/encrypted devices (e.g. TM-050B). Legacy = older FtNetManager plugs.",
+          "source_ip": "Local IP of the interface on the plugs' network (e.g. 10.30.0.9). Blank uses all interfaces.",
+          "broadcast_address": "Broadcast address (e.g. 10.30.0.255). Blank uses 255.255.255.255."
+        }
+      }
+    }
+  }
+}
